@@ -1,0 +1,14 @@
+name: Ahmed Security Lab Cycle
+
+on: [push]
+
+jobs:
+  run-security-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Step 1 - Fetching Code
+        uses: actions/checkout@v4
+
+      - name: Step 2 - Executing Command
+        run: echo "Hello Ahmed! Your GitHub Actions VM is running perfectly 🚀v
