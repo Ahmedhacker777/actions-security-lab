@@ -11,4 +11,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Step 2 - Executing Command
-        run: echo "Hello Ahmed! Your GitHub Actions VM is running perfectly 🚀v
+     run: echo "Hello Ahmed! Your GitHub Actions VM is running perfectly 🚀"
